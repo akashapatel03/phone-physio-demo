@@ -1,0 +1,1 @@
+{ "name": "Phone physio", "short_name": "Phone physio", "description": "Research demo, not medical care.", "start_url": ".", "scope": ".", "display": "standalone", "background_color": "#0f2b25", "theme_color": "#0f2b25", "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }] }
